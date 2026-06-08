@@ -18,6 +18,4 @@ A React and Vite blog website.
    npm run dev
    ```
 
-## Environment Variables
 
-Real Firebase keys and project values should stay in `.env`. The `.env` file is ignored by Git and should not be committed.
