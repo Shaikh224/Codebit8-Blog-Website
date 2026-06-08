@@ -1,0 +1,30 @@
+# General rules for all user agents
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /database/
+Disallow: /firebase/
+Disallow: /functions/
+Disallow: /storage/
+Disallow: /search-results/
+
+# Block URLs with specific query parameters
+Disallow: *?utm_
+
+# Set a crawl delay for all bots
+Crawl-delay: 10
+
+# Provide the location of the XML sitemap
+Sitemap: https://codebit8.com/sitemap.xml
+
+# Allow Googlebot to crawl the entire site with a specified delay
+User-agent: Googlebot
+Crawl-delay: 10
+
+# Block Bingbot from crawling specific URL patterns
+User-agent: Bingbot
+Disallow: /search-results/
+
+# Allow all bots to crawl the blog posts
+User-agent: *
+Allow: /blog/
